@@ -99,115 +99,115 @@ jobs:
             variant: win-x64
             build: npm run build-nsis
             extraDeps: |
-              npm install @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64
             ext: exe
 
           - os: windows-latest
             variant: win-x64-portable
             build: npm run build-portable
             extraDeps: |
-              npm install @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64
             ext: exe
 
           - os: windows-latest
             variant: win-x64-folder-portable
             build: npm run build-folder-portable
             extraDeps: |
-              npm install @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64
             ext: exe
 
           - os: windows-latest
             variant: win-x64-folder-portable
             build: npm run build-folder-portable-7z
             extraDeps: |
-              npm install @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64
             ext: 7z
 
           - os: windows-latest
             variant: win-arm64
             build: npm run build-nsis-arm
             extraDeps: |
-              npm install @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-win32-arm64 @img-custom/sharp-win32-x64
             ext: exe
 
           - os: ubuntu-latest
             variant: linux-x64
             build: npm run build-deb
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: deb
 
           - os: ubuntu-latest
             variant: linux-x64
             build: npm run build-appimage-nightly
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: AppImage
 
           - os: ubuntu-latest
             variant: linux-x64
             build: npm run build-flatpak
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: flatpak
 
           - os: ubuntu-latest
             variant: linux-x64-folder-portable
             build: npm run build-linux-folder-portable-x64
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: 7z
 
           - os: ubuntu-latest
             variant: linux-arm64
             build: npm run build-deb-arm
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: deb
 
           - os: ubuntu-latest
             variant: linux-arm64
             build: npm run build-appimage-arm-nightly
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: AppImage
 
           - os: ubuntu-latest
             variant: linux-arm64-folder-portable
             build: npm run build-linux-folder-portable-arm
             extraDeps: |
-              npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+              @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
             ext: 7z
 
           # - os: ubuntu-latest
           #   variant: linux-arm64
           #   build: npm run build-flatpak-arm
           #   extraDeps: |
-          #     npm install @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64 --force && node scripts/sharp-copy-custom.js
-          #     npm install @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64 --force && node scripts/sharp-copy-custom.js
+          #     @img-custom/sharp-libvips-linuxmusl-x64 @img-custom/sharp-libvips-linux-x64 @img-custom/sharp-linuxmusl-x64 @img-custom/sharp-linux-x64
+          #     @img-custom/sharp-libvips-linux-arm64 @img-custom/sharp-libvips-linuxmusl-arm64 @img-custom/sharp-linux-arm64 @img-custom/sharp-linuxmusl-arm64
           #   ext: flatpak
 
           - os: macos-26-intel
             variant: mac-x64
             build: npm run build-mac-dmg-nightly
             extraDeps: |
-              npm install @img-custom/sharp-darwin-x64 @img-custom/sharp-libvips-darwin-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-darwin-arm64 @img-custom/sharp-libvips-darwin-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-darwin-x64 @img-custom/sharp-libvips-darwin-x64
+              @img-custom/sharp-darwin-arm64 @img-custom/sharp-libvips-darwin-arm64
             ext: dmg
 
           - os: macos-26
             variant: mac-arm64
             build: npm run build-mac-dmg-nightly-arm
             extraDeps: |
-              npm install @img-custom/sharp-darwin-x64 @img-custom/sharp-libvips-darwin-x64 --force && node scripts/sharp-copy-custom.js
-              npm install @img-custom/sharp-darwin-arm64 @img-custom/sharp-libvips-darwin-arm64 --force && node scripts/sharp-copy-custom.js
+              @img-custom/sharp-darwin-x64 @img-custom/sharp-libvips-darwin-x64
+              @img-custom/sharp-darwin-arm64 @img-custom/sharp-libvips-darwin-arm64
             ext: dmg
 
     runs-on: ${{ matrix.os }}
@@ -243,7 +243,21 @@ jobs:
 
       - name: Install extra deps for sharp
         working-directory: source
-        run: ${{ matrix.extraDeps }}
+        shell: bash
+        env:
+          SHARP_PACKAGES: ${{ matrix.extraDeps }}
+        run: |
+          packages=$(node -e '
+            const overrides = require("./package.json").overrides.sharp;
+            const packages = process.env.SHARP_PACKAGES.trim().split(/\s+/).map(name => {
+              const spec = overrides[name.replace("@img-custom/", "@img/")];
+              if (!spec || !spec.startsWith("npm:" + name + "@")) throw new Error("Missing Sharp override for " + name);
+              return spec.slice(4);
+            });
+            console.log(packages.join(" "));
+          ')
+          npm install $packages --force
+          node scripts/sharp-copy-custom.js
 
       - name: Copy zstd native modules
         working-directory: source
